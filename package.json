@@ -1,0 +1,17 @@
+{
+  "name": "express-rate-limiter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Express fixed-window in-memory rate limiter.",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test:curl": "bash scripts/test-all.sh"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
